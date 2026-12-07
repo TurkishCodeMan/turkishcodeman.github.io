@@ -4,29 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Hüseyin Altıkulaç — AI Engineer, LLM &amp; Agentic Systems</title>
-<meta name="description" content="Hüseyin Altıkulaç, MSc. — AI/GenAI mühendisi. LLM fine-tuning, agentic sistemler, RAG ve Türkçe karar modelleri (KUTUP-1, Laya-TR).">
+<title data-en="Hüseyin Altıkulaç — AI Engineer, LLM &amp; Agentic Systems">Hüseyin Altıkulaç — AI Engineer, LLM &amp; Agentic Systems</title>
+<meta name="description" content="Hüseyin Altıkulaç, MSc. — AI/GenAI mühendisi. LLM fine-tuning, agentic sistemler, RAG ve Türkçe karar modelleri (KUTUP-1, Laya-TR)." data-en="Hüseyin Altıkulaç, MSc. — AI/GenAI engineer. LLM fine-tuning, agentic systems, RAG and Turkish decision models (KUTUP-1, Laya-TR).">
 <meta property="og:title" content="Hüseyin Altıkulaç — AI Engineer, LLM & Agentic Systems">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://turkishcodeman.github.io/profile.jpg">
 <link rel="icon" href="profile.jpg">
 <style>
-:root{--ink:#15241f;--muted:#5d6b64;--paper:#f2f2e9;--white:#fcfcf8;--green:#c7f36b;--line:#daddd2;--bar:#cfd6c6;
+:root{--ink:#15241f;--muted:#5d6b64;--paper:#f2f2e9;--white:#fcfcf8;--green:#c7f36b;--line:#daddd2;
 --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--sans:Inter,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;--serif:Iowan Old Style,"Palatino Linotype",Georgia,serif}
-@media(prefers-color-scheme:dark){:root{--ink:#e9eee6;--muted:#9aa89f;--paper:#10150f;--white:#171f18;--line:#273229;--bar:#2c382d}.hero{background:#0a0e09!important}}
+@media(prefers-color-scheme:dark){:root{--ink:#e9eee6;--muted:#9aa89f;--paper:#10150f;--white:#171f18;--line:#273229}.hero{background:#0a0e09!important}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55}
-a{color:inherit}a:focus-visible{outline:3px solid #679c14;outline-offset:4px}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid #679c14;outline-offset:4px}
 .shell{width:min(1100px,calc(100% - 48px));margin:0 auto}
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:760;letter-spacing:-.04em}
 .brand img{width:36px;height:36px;border-radius:50%;object-fit:cover}
-.nav{display:flex;gap:clamp(14px,2.6vw,28px)}
+.right{display:flex;align-items:center;gap:clamp(14px,2.4vw,26px)}
+.nav{display:flex;gap:clamp(12px,2.2vw,24px)}
 .nav a{color:var(--muted);font:600 11px var(--mono);letter-spacing:.06em;text-decoration:none;text-transform:uppercase}
 .nav a:hover{color:#5a8419}
+.lang{display:flex;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.lang button{border:0;background:transparent;color:var(--muted);padding:7px 10px;font:700 10px var(--mono);letter-spacing:.06em;cursor:pointer}
+.lang button[aria-pressed=true]{background:#15241f;color:var(--green)}
 .hero{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 250px;gap:clamp(24px,5vw,64px);align-items:center;background:#15241f;color:#f6f7ef;border-radius:6px;padding:clamp(32px,6vw,72px)}
 .hero::after{content:"";position:absolute;width:min(45vw,500px);aspect-ratio:1;border:1px solid rgba(199,243,107,.26);border-radius:50%;right:-12%;top:0;box-shadow:0 0 0 34px rgba(199,243,107,.04);pointer-events:none}
 .hero>*{position:relative;z-index:1}
+.portrait{margin:0}
 .portrait img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:1px solid rgba(199,243,107,.5);box-shadow:12px 12px 0 rgba(199,243,107,.12)}
 .portrait figcaption{margin-top:16px;text-align:center;color:#b8c5bb;font:500 9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
 .eyebrow{margin:0 0 20px;color:var(--green);font:600 11px var(--mono);letter-spacing:.15em;text-transform:uppercase}
@@ -50,12 +55,12 @@ section{padding:clamp(56px,8vw,96px) 0}section+section,.stats+section{border-top
 h2{margin:0;font-size:clamp(30px,5vw,52px);font-weight:620;line-height:1.05;letter-spacing:-.06em}
 .about{max-width:760px;margin:0 0 16px;font:400 clamp(18px,2.4vw,23px)/1.5 var(--serif);color:var(--muted)}
 .about strong{color:var(--ink);font-weight:600}
-.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:36px;border-top:1px solid var(--line)}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;border-top:1px solid var(--line)}
 .pillar{padding:16px 12px 16px 0;border-bottom:1px solid var(--line)}
 .pillar small{display:block;color:var(--muted);font:500 9px var(--mono);letter-spacing:.11em;text-transform:uppercase;margin-bottom:6px}
 .pillar span{font-size:14px;font-weight:650}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.card{display:flex;flex-direction:column;min-height:200px;padding:22px;background:var(--white);border:1px solid var(--line);border-radius:4px;text-decoration:none;transition:transform .2s,border-color .2s}
+.card{display:flex;flex-direction:column;min-height:190px;padding:22px;background:var(--white);border:1px solid var(--line);border-radius:4px;text-decoration:none;transition:transform .2s,border-color .2s}
 a.card:hover{transform:translateY(-3px);border-color:#9eaf96}
 .meta{display:flex;justify-content:space-between;gap:10px;margin-bottom:28px;color:var(--muted);font:500 10px var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .card h3{margin:0;font-size:20px;line-height:1.15;letter-spacing:-.03em;word-break:break-word}
@@ -63,6 +68,7 @@ a.card:hover{transform:translateY(-3px);border-color:#9eaf96}
 .card .go{margin-top:auto;padding-top:18px;font:600 11px var(--mono)}
 .card.feat{background:#15241f;border-color:#15241f;color:#f6f7ef}
 .card.feat p,.card.feat .meta{color:#aeb9b0}.card.feat .go{color:var(--green)}
+.note{margin:22px 0 0;color:var(--muted);font:500 10px var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .research{display:grid;grid-template-columns:1.2fr 1fr;gap:12px}
 .bench{padding:26px;background:#15241f;color:#f6f7ef;border-radius:4px}
 .bench .meta{color:var(--green);margin-bottom:10px}
@@ -70,7 +76,7 @@ a.card:hover{transform:translateY(-3px);border-color:#9eaf96}
 .bench p{margin:0 0 22px;color:#aeb9b0;font-size:13px}
 .row{display:grid;grid-template-columns:150px 1fr 56px;gap:10px;align-items:center;margin:10px 0;font:500 11px var(--mono)}
 .row i{display:block;height:10px;border-radius:2px;background:#33433a}
-.row i u{display:block;height:100%;border-radius:2px;background:#6c7f73;text-decoration:none}
+.row i u{display:block;height:100%;border-radius:2px;background:#6c7f73}
 .row.me i u{background:var(--green)}.row.me{color:var(--green)}
 .row em{font-style:normal;text-align:right}
 .tl{border-top:1px solid var(--line)}
@@ -83,10 +89,11 @@ a.card:hover{transform:translateY(-3px);border-color:#9eaf96}
 .links a:hover{border-color:#738a65;background:var(--white)}
 footer{border-top:1px solid var(--line);padding:20px 0 30px;color:var(--muted);font:500 10px var(--mono);letter-spacing:.07em;text-transform:uppercase}
 footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:1000px){.nav{display:none}}
 @media(max-width:860px){.research{grid-template-columns:1fr}.stats,.pillars{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.shell{width:calc(100% - 32px)}.grid{grid-template-columns:1fr}.sh,.job{grid-template-columns:1fr;gap:8px}
 .hero{grid-template-columns:96px 1fr;gap:16px;padding:28px 22px}.portrait{grid-column:1;grid-row:1}.portrait figcaption{display:none}.portrait img{box-shadow:5px 5px 0 rgba(199,243,107,.12)}
-.hero>div:first-child{grid-column:1/-1;grid-row:2}.nav a:nth-child(n+4){display:none}.brand span{display:none}.row{grid-template-columns:110px 1fr 48px}}
+.hero>div:first-child{grid-column:1/-1;grid-row:2}.brand span{display:none}.row{grid-template-columns:110px 1fr 48px}}
 @media(min-width:761px) and (max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
@@ -94,108 +101,128 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
 <div class="shell">
   <header class="topbar">
     <a class="brand" href="#top"><img src="profile.jpg" alt=""><span>Hüseyin Altıkulaç</span></a>
-    <nav class="nav"><a href="#about">Hakkımda</a><a href="#research">Araştırma</a><a href="#experience">Deneyim</a><a href="#projects">Projeler</a><a href="#models">Modeller</a><a href="#contact">İletişim</a></nav>
+    <div class="right">
+      <nav class="nav">
+        <a href="#about" data-en="About">Hakkımda</a><a href="#research" data-en="Research">Araştırma</a><a href="#labs" data-en="Architectures">Mimariler</a><a href="#experience" data-en="Experience">Deneyim</a><a href="#projects" data-en="Projects">Projeler</a><a href="#contact" data-en="Contact">İletişim</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set="tr" aria-pressed="true">TR</button><button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
   </header>
 
   <main id="top">
     <div class="hero">
       <div>
-        <p class="eyebrow">AI / GenAI Engineer · Malatya &amp; İstanbul</p>
+        <p class="eyebrow" data-en="AI / GenAI Engineer · Malatya &amp; Istanbul">AI / GenAI Engineer · Malatya &amp; İstanbul</p>
         <h1>Hüseyin<br><span>Altıkulaç</span></h1>
-        <p class="lead"><strong>MSc.</strong> Production seviyesinde <strong>LLM, RAG ve agentic AI</strong> sistemleri geliştiriyorum. Fine-tuning, agent harness ve uçtan uca transformer mimarileri üzerine çalışıyorum.</p>
+        <p class="lead" data-en="<strong>MSc.</strong> I build production-grade <strong>LLM, RAG and agentic AI</strong> systems. My work covers fine-tuning, agent harnesses and end-to-end transformer architectures."><strong>MSc.</strong> Production seviyesinde <strong>LLM, RAG ve agentic AI</strong> sistemleri geliştiriyorum. Fine-tuning, agent harness ve uçtan uca transformer mimarileri üzerine çalışıyorum.</p>
         <div class="actions">
-          <a class="btn" href="#research">Araştırmaya bak →</a>
+          <a class="btn" href="#research" data-en="See the research →">Araştırmaya bak →</a>
           <a class="btn alt" href="https://github.com/TurkishCodeMan" target="_blank" rel="noopener">GitHub</a>
           <a class="btn alt" href="https://huggingface.co/TurkishCodeMan" target="_blank" rel="noopener">Hugging Face</a>
         </div>
         <div class="chips"><span class="chip">LLM</span><span class="chip">RAG</span><span class="chip">AI Agents</span><span class="chip">Fine-Tuning</span><span class="chip">GRPO · DPO · PPO</span><span class="chip">MCP</span></div>
       </div>
-      <figure class="portrait" style="margin:0"><img src="profile.jpg" alt="Hüseyin Altıkulaç portresi"><figcaption>Hüseyin Altıkulaç, MSc.</figcaption></figure>
+      <figure class="portrait"><img src="profile.jpg" alt="Hüseyin Altıkulaç"><figcaption>Hüseyin Altıkulaç, MSc.</figcaption></figure>
     </div>
 
     <div class="stats">
-      <div class="stat"><b>17</b><span>Hugging Face modeli</span></div>
-      <div class="stat"><b>100+</b><span>GitHub reposu</span></div>
-      <div class="stat"><b>43 ms</b><span>KUTUP-1 karar gecikmesi</span></div>
-      <div class="stat"><b>5+</b><span>Yıl yazılım deneyimi</span></div>
+      <div class="stat"><b>17</b><span data-en="Hugging Face models">Hugging Face modeli</span></div>
+      <div class="stat"><b>100+</b><span data-en="GitHub repositories">GitHub reposu</span></div>
+      <div class="stat"><b>43 ms</b><span data-en="KUTUP-1 decision latency">KUTUP-1 karar gecikmesi</span></div>
+      <div class="stat"><b>5+</b><span data-en="Years in software">Yıl yazılım deneyimi</span></div>
     </div>
 
     <section id="about">
-      <div class="sh"><span class="kicker">01 / Hakkımda</span><h2>Modeli eğitmekten ürüne taşımaya.</h2></div>
-      <p class="about">Bilgisayar mühendisiyim; <strong>LLM</strong>, <strong>AI agent</strong>, bilgisayarlı görü ve fine-tuning teknikleri üzerine çalışıyorum. İlgi alanlarım inference sistemleri, model optimizasyonu ve <strong>RL (GRPO, PPO, DPO)</strong>.</p>
-      <p class="about">LangChain ile çoklu agent sistemleri kuruyor, Airflow, Kong ve OPA gibi araçlarla full-stack agentic uygulamalar geliştiriyorum.</p>
+      <div class="sh"><span class="kicker" data-en="01 / About">01 / Hakkımda</span><h2 data-en="From training the model to shipping the product.">Modeli eğitmekten ürüne taşımaya.</h2></div>
+      <p class="about" data-en="I'm a computer engineer working on <strong>LLMs</strong>, <strong>AI agents</strong>, computer vision and fine-tuning. My interests are inference systems, model optimization and <strong>RL (GRPO, PPO, DPO)</strong>.">Bilgisayar mühendisiyim; <strong>LLM</strong>, <strong>AI agent</strong>, bilgisayarlı görü ve fine-tuning teknikleri üzerine çalışıyorum. İlgi alanlarım inference sistemleri, model optimizasyonu ve <strong>RL (GRPO, PPO, DPO)</strong>.</p>
+      <p class="about" data-en="I build multi-agent systems with LangChain and full-stack agentic applications with tools such as Airflow, Kong and OPA.">LangChain ile çoklu agent sistemleri kuruyor, Airflow, Kong ve OPA gibi araçlarla full-stack agentic uygulamalar geliştiriyorum.</p>
       <div class="pillars">
-        <div class="pillar"><small>01 Agents</small><span>Çoklu agent orkestrasyonu</span></div>
+        <div class="pillar"><small>01 Agents</small><span data-en="Multi-agent orchestration">Çoklu agent orkestrasyonu</span></div>
         <div class="pillar"><small>02 Training</small><span>SFT, DPO, GRPO, LoRA</span></div>
-        <div class="pillar"><small>03 RAG</small><span>Çok kaynaklı bilgi asistanları</span></div>
-        <div class="pillar"><small>04 Mimari</small><span>Sıfırdan transformer / karar modelleri</span></div>
+        <div class="pillar"><small>03 RAG</small><span data-en="Multi-source knowledge assistants">Çok kaynaklı bilgi asistanları</span></div>
+        <div class="pillar"><small data-en="04 Architecture">04 Mimari</small><span data-en="Transformers and decision models from scratch">Sıfırdan transformer / karar modelleri</span></div>
       </div>
     </section>
 
     <section id="research">
-      <div class="sh"><span class="kicker">02 / Araştırma</span><h2>Türkçe için hızlı karar modelleri.</h2></div>
+      <div class="sh"><span class="kicker" data-en="02 / Research">02 / Araştırma</span><h2 data-en="Fast decision models for Turkish.">Türkçe için hızlı karar modelleri.</h2></div>
       <div class="research">
         <div class="bench">
-          <div class="meta"><span>KUTUP-1-Decision-2B</span><span>MMLU-Pro-TR · 11.842 soru</span></div>
-          <h3>Tek ileri geçişte karar</h3>
-          <p>Kelime üretmeyen, yapılandırılmış karar ve güven skoru veren 2B Türkçe model. Qwen3.5-2B-Base üzerine iki aşamalı eğitim: Head Warmup → Knowledge LoRA.</p>
+          <div class="meta"><span>KUTUP-1-Decision-2B</span><span data-en="MMLU-Pro-TR · 11,842 questions">MMLU-Pro-TR · 11.842 soru</span></div>
+          <h3 data-en="One forward pass, one decision">Tek ileri geçişte karar</h3>
+          <p data-en="A 2B Turkish model that generates no words, only structured decisions with confidence scores. Two-stage training on Qwen3.5-2B-Base: Head Warmup → Knowledge LoRA.">Kelime üretmeyen, yapılandırılmış karar ve güven skoru veren 2B Türkçe model. Qwen3.5-2B-Base üzerine iki aşamalı eğitim: Head Warmup → Knowledge LoRA.</p>
           <div class="row"><span>CLEF-Flash 9B</span><i><u style="width:41.88%"></u></i><em>41.9%</em></div>
           <div class="row me"><span>KUTUP-1 2B ★</span><i><u style="width:34.12%"></u></i><em>34.1%</em></div>
           <div class="row"><span>LiquidAI d1-3B</span><i><u style="width:27.24%"></u></i><em>27.2%</em></div>
           <div class="row"><span>Laya-Multilingual</span><i><u style="width:11.76%"></u></i><em>11.8%</em></div>
-          <p style="margin:18px 0 0;font-size:11px">Skorlar benim ölçümlerim; gecikme KUTUP-1 için ~43 ms.</p>
+          <p style="margin:18px 0 0;font-size:11px" data-en="Scores are my own measurements; KUTUP-1 latency is ~43 ms.">Skorlar benim ölçümlerim; gecikme KUTUP-1 için ~43 ms.</p>
         </div>
         <div style="display:grid;gap:12px">
-          <a class="card" href="https://huggingface.co/TurkishCodeMan/laya-tr" target="_blank" rel="noopener"><div class="meta"><span>Laya-TR</span><span>322M</span></div><h3>%11.7 → %18.9</h3><p>Laya Multilingual'ı Full FT ile 10 dakikada Türkçeye uyarladım: +%61.8 bağıl artış, soru başına ~9.8 ms.</p><span class="go">Hugging Face ↗</span></a>
-          <a class="card" href="https://huggingface.co/TurkishCodeMan/KUTUP-1-Decision-2B" target="_blank" rel="noopener"><div class="meta"><span>Model &amp; kod</span><span>2026</span></div><h3>KUTUP-1-Decision-2B</h3><p>Ajan yönlendirme, içerik denetimi ve JSON durum analizi için hafif karar motoru.</p><span class="go">Hugging Face ↗</span></a>
+          <a class="card" href="https://huggingface.co/TurkishCodeMan/laya-tr" target="_blank" rel="noopener"><div class="meta"><span>Laya-TR</span><span>322M</span></div><h3>11.7% → 18.9%</h3><p data-en="I adapted Laya Multilingual to Turkish with full fine-tuning in 10 minutes: +61.8% relative gain, ~9.8 ms per question.">Laya Multilingual'ı Full FT ile 10 dakikada Türkçeye uyarladım: +%61.8 bağıl artış, soru başına ~9.8 ms.</p><span class="go">Hugging Face ↗</span></a>
+          <a class="card" href="https://huggingface.co/TurkishCodeMan/KUTUP-1-Decision-2B" target="_blank" rel="noopener"><div class="meta"><span data-en="Model &amp; code">Model &amp; kod</span><span>2026</span></div><h3>KUTUP-1-Decision-2B</h3><p data-en="A lightweight decision engine for agent routing, content moderation and JSON state analysis.">Ajan yönlendirme, içerik denetimi ve JSON durum analizi için hafif karar motoru.</p><span class="go">Hugging Face ↗</span></a>
         </div>
       </div>
     </section>
 
+    <section id="labs">
+      <div class="sh"><span class="kicker" data-en="03 / Architectures">03 / Mimariler</span><h2 data-en="Systems I design and study.">Tasarladığım ve incelediğim sistemler.</h2></div>
+      <div class="grid">
+        <div class="card feat"><div class="meta"><span>Lab</span><span data-en="Local">Yerel</span></div><h3>Sokoban Reasoning Lab</h3><p data-en="A small, exactly verifiable environment for studying architectural choices and system-level planning.">Mimari tercihleri ve sistem seviyesinde planlamayı incelemek için küçük, tam doğrulanabilir bir ortam.</p></div>
+        <div class="card"><div class="meta"><span>Lab</span><span data-en="Local">Yerel</span></div><h3>Decision Lab</h3><p data-en="An educational experiment on how a tiny transformer learns navigation decisions next to an external planner.">Küçük bir transformer'ın harici bir planlayıcı yanında navigasyon kararlarını nasıl öğrendiğini gösteren eğitsel deney.</p></div>
+        <div class="card"><div class="meta"><span>Platform</span><span data-en="On-premise">Yerinde kurulum</span></div><h3>Custom-Harness</h3><p data-en="An on-premise AI agent platform that keeps company data inside the company's own infrastructure.">Şirket verisini kurumun kendi altyapısında tutan, yerinde kurulumlu AI agent platformu.</p></div>
+        <div class="card"><div class="meta"><span>Framework</span><span>Python</span></div><h3>Cordis-Python</h3><p data-en="A micro-kernel IoC and dependency-injection framework for modern Python and AI agents.">Modern Python ve AI agent'lar için mikro-çekirdek IoC ve bağımlılık enjeksiyonu framework'ü.</p></div>
+        <div class="card"><div class="meta"><span>Agent</span><span>Python</span></div><h3>Code Mode Agent</h3><p data-en="A code-executing agent that works through tools, with local-model support and a benchmark suite.">Araçlar üzerinden kod çalıştıran, yerel model destekli ve benchmark paketi olan agent.</p></div>
+        
+      </div>
+      <p class="note" data-en="Overview only. These projects are not public.">Yalnızca genel bilgi. Bu projeler herkese açık değil.</p>
+    </section>
+
     <section id="experience">
-      <div class="sh"><span class="kicker">03 / Deneyim</span><h2>Kariyer.</h2></div>
+      <div class="sh"><span class="kicker" data-en="04 / Experience">04 / Deneyim</span><h2 data-en="Career.">Kariyer.</h2></div>
       <div class="tl">
-        <div class="job"><time>May 2025 — Devam ediyor</time><div><h3>AI Engineer · ArtificaX Technologies</h3><p>İstanbul · Hibrit. AI agent ve ölçeklenebilir agentic sistemler geliştiriyorum.</p></div></div>
-        <div class="job"><time>Şub 2024 — Devam ediyor</time><div><h3>Yüksek Lisans · İnönü Üniversitesi</h3><p>Malatya.</p></div></div>
-        <div class="job"><time>Haz 2021 — May 2025</time><div><h3>Software Engineer · DSumma</h3><p>Danimarka · Tam zamanlı.</p></div></div>
-        <div class="job"><time>Şub 2021 — Haz 2021</time><div><h3>Frontend Developer · izersoft</h3><p>İzmir.</p></div></div>
+        <div class="job"><time data-en="May 2025 — Present">May 2025 — Devam ediyor</time><div><h3>AI Engineer · ArtificaX Technologies</h3><p data-en="Istanbul · Hybrid. Building AI agents and scalable agentic systems.">İstanbul · Hibrit. AI agent ve ölçeklenebilir agentic sistemler geliştiriyorum.</p></div></div>
+        <div class="job"><time data-en="Feb 2024 — Present">Şub 2024 — Devam ediyor</time><div><h3 data-en="MSc · İnönü University">Yüksek Lisans · İnönü Üniversitesi</h3><p>Malatya.</p></div></div>
+        <div class="job"><time data-en="Jun 2021 — May 2025">Haz 2021 — May 2025</time><div><h3>Software Engineer · DSumma</h3><p data-en="Denmark · Full-time.">Danimarka · Tam zamanlı.</p></div></div>
+        <div class="job"><time data-en="Feb 2021 — Jun 2021">Şub 2021 — Haz 2021</time><div><h3>Frontend Developer · izersoft</h3><p>İzmir.</p></div></div>
       </div>
     </section>
 
     <section id="projects">
-      <div class="sh"><span class="kicker">04 / Projeler</span><h2>Seçili çalışmalar.</h2></div>
+      <div class="sh"><span class="kicker" data-en="05 / Projects">05 / Projeler</span><h2 data-en="Selected work.">Seçili çalışmalar.</h2></div>
       <div class="grid">
-        <a class="card feat" href="https://github.com/TurkishCodeMan/hotel_assist" target="_blank" rel="noopener"><div class="meta"><span>01</span><span>Python</span></div><h3>ReserveAI / hotel_assist</h3><p>LangGraph + Gemini + MCP ile otel rezervasyonlarını uçtan uca yöneten diyalog tabanlı agent sistemi. Streamlit arayüzü.</p><span class="go">GitHub ↗</span></a>
-        <a class="card" href="https://github.com/TurkishCodeMan/Google_Sheet_MCP" target="_blank" rel="noopener"><div class="meta"><span>02</span><span>Python</span></div><h3>Google_Sheet_MCP</h3><p>Agent'ların Google Sheets ile konuşması için MCP sunucusu.</p><span class="go">GitHub ↗</span></a>
-        <a class="card" href="https://github.com/TurkishCodeMan/A2A_AGENT_REVIEW" target="_blank" rel="noopener"><div class="meta"><span>03</span><span>JavaScript</span></div><h3>A2A_AGENT_REVIEW</h3><p>Agent-to-agent (A2A) protokolü incelemesi.</p><span class="go">GitHub ↗</span></a>
-        <a class="card" href="https://github.com/TurkishCodeMan/Standalone-LFM2.5-350M-Base-LLM-Architecture-Review" target="_blank" rel="noopener"><div class="meta"><span>04</span><span>Notebook</span></div><h3>LFM2.5-350M Architecture Review</h3><p>Base LLM mimarisi incelemesi.</p><span class="go">GitHub ↗</span></a>
-        <a class="card" href="https://turkishcodeman.github.io/ai-blog/" target="_blank" rel="noopener"><div class="meta"><span>05</span><span>TypeScript</span></div><h3>ai-blog</h3><p>Yapay zekâ üzerine yazılarım.</p><span class="go">Blog ↗</span></a>
-        <a class="card" href="https://github.com/TurkishCodeMan/Functional-Examples-And-Jest-Test" target="_blank" rel="noopener"><div class="meta"><span>06</span><span>HTML</span></div><h3>Functional Examples &amp; Jest</h3><p>Parcel Bundler ile Jest test örnekleri.</p><span class="go">GitHub ↗</span></a>
+        <a class="card feat" href="https://github.com/TurkishCodeMan/hotel_assist" target="_blank" rel="noopener"><div class="meta"><span>01</span><span>Python</span></div><h3>ReserveAI / hotel_assist</h3><p data-en="A conversational agent system on LangGraph + Gemini + MCP that handles hotel reservations end to end. Streamlit UI.">LangGraph + Gemini + MCP ile otel rezervasyonlarını uçtan uca yöneten diyalog tabanlı agent sistemi. Streamlit arayüzü.</p><span class="go">GitHub ↗</span></a>
+        <a class="card" href="https://github.com/TurkishCodeMan/Google_Sheet_MCP" target="_blank" rel="noopener"><div class="meta"><span>02</span><span>Python</span></div><h3>Google_Sheet_MCP</h3><p data-en="An MCP server that lets agents talk to Google Sheets.">Agent'ların Google Sheets ile konuşması için MCP sunucusu.</p><span class="go">GitHub ↗</span></a>
+        <a class="card" href="https://github.com/TurkishCodeMan/A2A_AGENT_REVIEW" target="_blank" rel="noopener"><div class="meta"><span>03</span><span>JavaScript</span></div><h3>A2A_AGENT_REVIEW</h3><p data-en="A review of the agent-to-agent (A2A) protocol.">Agent-to-agent (A2A) protokolü incelemesi.</p><span class="go">GitHub ↗</span></a>
+        <a class="card" href="https://github.com/TurkishCodeMan/Standalone-LFM2.5-350M-Base-LLM-Architecture-Review" target="_blank" rel="noopener"><div class="meta"><span>04</span><span>Notebook</span></div><h3>LFM2.5-350M Architecture Review</h3><p data-en="A base LLM architecture review.">Base LLM mimarisi incelemesi.</p><span class="go">GitHub ↗</span></a>
+        <a class="card" href="https://turkishcodeman.github.io/ai-blog/" target="_blank" rel="noopener"><div class="meta"><span>05</span><span>TypeScript</span></div><h3>ai-blog</h3><p data-en="My writing on AI.">Yapay zekâ üzerine yazılarım.</p><span class="go">Blog ↗</span></a>
+        <a class="card" href="https://github.com/TurkishCodeMan/Functional-Examples-And-Jest-Test" target="_blank" rel="noopener"><div class="meta"><span>06</span><span>HTML</span></div><h3>Functional Examples &amp; Jest</h3><p data-en="Jest test examples with Parcel Bundler.">Parcel Bundler ile Jest test örnekleri.</p><span class="go">GitHub ↗</span></a>
       </div>
-      <p style="margin-top:20px"><a href="https://github.com/TurkishCodeMan?tab=repositories" target="_blank" rel="noopener" style="font:600 11px var(--mono)">Tüm repolar →</a></p>
+      <p style="margin-top:20px"><a href="https://github.com/TurkishCodeMan?tab=repositories" target="_blank" rel="noopener" style="font:600 11px var(--mono)" data-en="All repositories →">Tüm repolar →</a></p>
     </section>
 
     <section id="models">
-      <div class="sh"><span class="kicker">05 / Hugging Face</span><h2>Modeller &amp; veri setleri.</h2></div>
+      <div class="sh"><span class="kicker">06 / Hugging Face</span><h2 data-en="Models &amp; datasets.">Modeller &amp; veri setleri.</h2></div>
       <div class="grid">
-        <a class="card" href="https://huggingface.co/TurkishCodeMan/Nanbeige4.1-3B-Gmail-Tool-Use" target="_blank" rel="noopener"><div class="meta"><span>Tool use</span><span>SFT + DPO</span></div><h3>Nanbeige4.1-3B Gmail Tool-Use</h3><p>Gmail araç çağrıları için SFT ve DPO ile eğitilmiş 3B model.</p><span class="go">Hugging Face ↗</span></a>
-        <a class="card" href="https://huggingface.co/TurkishCodeMan/NeuroVoice-0.5B" target="_blank" rel="noopener"><div class="meta"><span>Ses</span><span>TTS</span></div><h3>NeuroVoice-0.5B</h3><p>Ses klonlama yapabilen metinden sese modeli.</p><span class="go">Hugging Face ↗</span></a>
-        <a class="card" href="https://huggingface.co/TurkishCodeMan/DeepSeek-R1-Turkish-Dialog-Dataset" target="_blank" rel="noopener"><div class="meta"><span>Türkçe</span><span>LoRA</span></div><h3>DeepSeek-R1 Turkish Dialog</h3><p>DeepSeek-R1-Distill-Llama-8B, 50k+ Türkçe diyalog ile fine-tune.</p><span class="go">Hugging Face ↗</span></a>
-        <a class="card" href="https://huggingface.co/TurkishCodeMan/LFM2.5-VL-450M-Pre-Disaster-Detection" target="_blank" rel="noopener"><div class="meta"><span>Görü + dil</span><span>2026</span></div><h3>LFM2.5-VL Pre-Disaster Detection</h3><p>LFM2.5-VL-450M ile afet öncesi görüntü analizi.</p><span class="go">Hugging Face ↗</span></a>
-        <a class="card" href="https://huggingface.co/TurkishCodeMan/Qwen3.5-0.8B-MapTrace-PartialFT" target="_blank" rel="noopener"><div class="meta"><span>Görü + dil</span><span>Harita</span></div><h3>Qwen3.5-0.8B MapTrace</h3><p>Haritalar üzerinde yol planlama için kısmi fine-tune.</p><span class="go">Hugging Face ↗</span></a>
-        <a class="card" href="https://huggingface.co/TurkishCodeMan/Qwen2.5-3B-Instruct-GRPO" target="_blank" rel="noopener"><div class="meta"><span>RL</span><span>GRPO</span></div><h3>Qwen2.5-3B-Instruct GRPO</h3><p>GRPO ile function-calling için eğitilmiş model.</p><span class="go">Hugging Face ↗</span></a>
+        <a class="card" href="https://huggingface.co/TurkishCodeMan/Nanbeige4.1-3B-Gmail-Tool-Use" target="_blank" rel="noopener"><div class="meta"><span>Tool use</span><span>SFT + DPO</span></div><h3>Nanbeige4.1-3B Gmail Tool-Use</h3><p data-en="A 3B model trained with SFT and DPO for Gmail tool calls.">Gmail araç çağrıları için SFT ve DPO ile eğitilmiş 3B model.</p><span class="go">Hugging Face ↗</span></a>
+        <a class="card" href="https://huggingface.co/TurkishCodeMan/NeuroVoice-0.5B" target="_blank" rel="noopener"><div class="meta"><span data-en="Audio">Ses</span><span>TTS</span></div><h3>NeuroVoice-0.5B</h3><p data-en="A text-to-speech model with voice cloning.">Ses klonlama yapabilen metinden sese modeli.</p><span class="go">Hugging Face ↗</span></a>
+        <a class="card" href="https://huggingface.co/TurkishCodeMan/DeepSeek-R1-Turkish-Dialog-Dataset" target="_blank" rel="noopener"><div class="meta"><span data-en="Turkish">Türkçe</span><span>LoRA</span></div><h3>DeepSeek-R1 Turkish Dialog</h3><p data-en="DeepSeek-R1-Distill-Llama-8B fine-tuned on 50k+ Turkish dialogues.">DeepSeek-R1-Distill-Llama-8B, 50k+ Türkçe diyalog ile fine-tune.</p><span class="go">Hugging Face ↗</span></a>
+        <a class="card" href="https://huggingface.co/TurkishCodeMan/LFM2.5-VL-450M-Pre-Disaster-Detection" target="_blank" rel="noopener"><div class="meta"><span data-en="Vision + language">Görü + dil</span><span>2026</span></div><h3>LFM2.5-VL Pre-Disaster Detection</h3><p data-en="Pre-disaster image analysis with LFM2.5-VL-450M.">LFM2.5-VL-450M ile afet öncesi görüntü analizi.</p><span class="go">Hugging Face ↗</span></a>
+        <a class="card" href="https://huggingface.co/TurkishCodeMan/Qwen3.5-0.8B-MapTrace-PartialFT" target="_blank" rel="noopener"><div class="meta"><span data-en="Vision + language">Görü + dil</span><span data-en="Maps">Harita</span></div><h3>Qwen3.5-0.8B MapTrace</h3><p data-en="Partial fine-tune for path planning on maps.">Haritalar üzerinde yol planlama için kısmi fine-tune.</p><span class="go">Hugging Face ↗</span></a>
+        <a class="card" href="https://huggingface.co/TurkishCodeMan/Qwen2.5-3B-Instruct-GRPO" target="_blank" rel="noopener"><div class="meta"><span>RL</span><span>GRPO</span></div><h3>Qwen2.5-3B-Instruct GRPO</h3><p data-en="A model trained with GRPO for function calling.">GRPO ile function-calling için eğitilmiş model.</p><span class="go">Hugging Face ↗</span></a>
       </div>
       <div class="links" style="margin-top:28px">
-        <a href="https://huggingface.co/datasets/TurkishCodeMan/Sentinel2-Turkey-VLM" target="_blank" rel="noopener">Veri · Sentinel2-Turkey-VLM</a>
-        <a href="https://huggingface.co/datasets/TurkishCodeMan/Sentinel2-Malatya-VLM" target="_blank" rel="noopener">Veri · Sentinel2-Malatya-VLM</a>
-        <a href="https://huggingface.co/datasets/TurkishCodeMan/Nanbeige4.1-3B-Gmail-Tool-Use-Datasets" target="_blank" rel="noopener">Veri · Gmail Tool-Use</a>
-        <a href="https://huggingface.co/datasets/TurkishCodeMan/recipe-synthetic-images-10k" target="_blank" rel="noopener">Veri · recipe-synthetic-images-10k</a>
-        <a href="https://huggingface.co/TurkishCodeMan" target="_blank" rel="noopener"><b>Tümü →</b></a>
+        <a href="https://huggingface.co/datasets/TurkishCodeMan/Sentinel2-Turkey-VLM" target="_blank" rel="noopener"><span data-en="Data">Veri</span> · Sentinel2-Turkey-VLM</a>
+        <a href="https://huggingface.co/datasets/TurkishCodeMan/Sentinel2-Malatya-VLM" target="_blank" rel="noopener"><span data-en="Data">Veri</span> · Sentinel2-Malatya-VLM</a>
+        <a href="https://huggingface.co/datasets/TurkishCodeMan/Nanbeige4.1-3B-Gmail-Tool-Use-Datasets" target="_blank" rel="noopener"><span data-en="Data">Veri</span> · Gmail Tool-Use</a>
+        <a href="https://huggingface.co/datasets/TurkishCodeMan/recipe-synthetic-images-10k" target="_blank" rel="noopener"><span data-en="Data">Veri</span> · recipe-synthetic-images-10k</a>
+        <a href="https://huggingface.co/TurkishCodeMan" target="_blank" rel="noopener"><b data-en="All →">Tümü →</b></a>
       </div>
     </section>
 
     <section id="contact">
-      <div class="sh"><span class="kicker">06 / İletişim</span><h2>Birlikte çalışalım.</h2></div>
+      <div class="sh"><span class="kicker" data-en="07 / Contact">07 / İletişim</span><h2 data-en="Let's work together.">Birlikte çalışalım.</h2></div>
       <div class="links">
         <a href="https://www.linkedin.com/in/huseyin-altikulac/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/TurkishCodeMan" target="_blank" rel="noopener">GitHub</a>
@@ -205,6 +232,27 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
     </section>
   </main>
 </div>
-<footer><div class="shell"><span>© 2026 Hüseyin Altıkulaç, MSc.</span><span>Malatya, Türkiye</span></div></footer>
+<footer><div class="shell"><span>© 2026 Hüseyin Altıkulaç, MSc.</span><span data-en="Malatya, Türkiye">Malatya, Türkiye</span></div></footer>
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('[data-en]'));
+  els.forEach(function(el){
+    el.dataset.tr = el.tagName==='META' ? el.getAttribute('content') : el.innerHTML;
+  });
+  function set(l){
+    els.forEach(function(el){
+      var v=l==='en'?el.dataset.en:el.dataset.tr;
+      if(el.tagName==='META')el.setAttribute('content',v);else el.innerHTML=v;
+    });
+    document.documentElement.lang=l;
+    [].forEach.call(document.querySelectorAll('.lang button'),function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+  var start=saved||((navigator.language||'').toLowerCase().indexOf('tr')===0?'tr':'en');
+  [].forEach.call(document.querySelectorAll('.lang button'),function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
+  if(start==='en')set('en');
+})();
+</script>
 </body>
 </html>
