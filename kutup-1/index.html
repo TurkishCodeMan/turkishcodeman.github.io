@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title data-en="KUTUP-1 &amp; Laya-TR — Technical notes">KUTUP-1 &amp; Laya-TR — Teknik notlar</title>
+<meta name="description" content="KUTUP-1-Decision-2B ve Laya-TR: Türkçe karar modelleri, MMLU-Pro-TR sonuçları ve eğitim notları." data-en="KUTUP-1-Decision-2B and Laya-TR: Turkish decision models, MMLU-Pro-TR results and training notes.">
+<link rel="icon" href="../profile.jpg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="bar">
+  <header class="shell topbar">
+    <a class="brand" href="../"><img src="../profile.jpg" alt=""><span>Hüseyin Altıkulaç</span></a>
+    <div class="right">
+      <a class="back" href="../#research" data-en="← Back to site">← Siteye dön</a>
+      <div class="lang" role="group" aria-label="Language"><button type="button" data-set="tr" aria-pressed="true">TR</button><button type="button" data-set="en" aria-pressed="false">EN</button></div>
+    </div>
+  </header>
+</div>
+<div class="shell">
+<main class="doc" id="top">
+  <p class="eyebrow" style="color:#5a8419" data-en="Technical notes · 2026">Teknik notlar · 2026</p>
+  <h1>KUTUP-1 &amp; Laya-TR</h1>
+  <p class="sub" data-en="Two small Turkish models that do not write text; they make one decision in a single forward pass.">Metin yazmayan, tek ileri geçişte karar veren iki küçük Türkçe model.</p>
+  <div class="cta">
+    <a href="https://huggingface.co/TurkishCodeMan/KUTUP-1-Decision-2B" target="_blank" rel="noopener">KUTUP-1 · Hugging Face ↗</a>
+    <a href="https://huggingface.co/TurkishCodeMan/laya-tr" target="_blank" rel="noopener">Laya-TR · Hugging Face ↗</a>
+  </div>
+
+  <h2 data-en="Why a decision model?">Neden karar modeli?</h2>
+  <p data-en="An agent often needs a small, fast answer rather than a paragraph: which tool should handle this request, is this content allowed, which option is correct. A generative LLM produces such answers token by token. A decision model scores the options in one pass and also says how sure it is, so it can act when confident and hand the case to a larger model when not.">Bir agent çoğu zaman paragraf değil, küçük ve hızlı bir cevap ister: bu isteği hangi araç karşılamalı, bu içerik uygun mu, hangi seçenek doğru. Üretici bir LLM bu cevabı token token yazar. Karar modeli ise seçenekleri tek geçişte puanlar ve ne kadar emin olduğunu da söyler. Emin olduğunda eyleme geçer, emin olmadığında vakayı daha büyük bir modele devreder.</p>
+  <p data-en="Both models follow the discriminative design popularised by Cloudflare's SystemOne / CLEF (Classification via Latent Evidence Fusion), as described in my own write-ups.">İki model de Cloudflare'ın SystemOne / CLEF (Classification via Latent Evidence Fusion) ile öne çıkan ayrımcı (discriminative) tasarımı izliyor; kendi yazılarımda anlattığım biçimde.</p>
+
+  <h2>KUTUP-1-Decision-2B</h2>
+  <p data-en="A 2-billion-parameter Turkish decision engine built on a Qwen3.5-2B-Base backbone with original Turkish datasets and two-stage training:">Qwen3.5-2B-Base omurgası üzerine özgün Türkçe veri setleriyle, iki aşamalı eğitimle hazırladığım 2 milyar parametreli Türkçe karar motoru:</p>
+  <pre>Stage 1: Head Warmup      -> only the decision head is trained
+Stage 2: Knowledge LoRA   -> LoRA adapters add Turkish knowledge to the backbone
+(planned) Stage 3: RLCD   -> Reinforcement Learning from Contrastive Decisions</pre>
+  <p data-en="Latency is about 43 ms per decision, and it runs on a single RTX 4090 using roughly 6–8 GB of VRAM.">Karar başına gecikme yaklaşık 43 ms; tek bir RTX 4090 üzerinde yaklaşık 6–8 GB VRAM ile çalışıyor.</p>
+
+  <h2 data-en="Benchmark: MMLU-Pro-TR">Benchmark: MMLU-Pro-TR</h2>
+  <p data-en="11,842 questions, 10 options each, university to PhD level. Random guessing gives 10%.">11.842 soru, her biri 10 seçenekli, üniversite–doktora düzeyi. Rastgele tahmin %10 verir.</p>
+  <table>
+    <tr><th data-en="Model">Model</th><th class="n" data-en="Accuracy">Doğruluk</th><th class="n">±95% CI</th><th class="n" data-en="Latency">Gecikme</th></tr>
+    <tr><td>Cloudflare CLEF-Flash (9B)</td><td class="n">41.88%</td><td class="n">±0.89</td><td class="n">79.67 ms</td></tr>
+    <tr class="me"><td>KUTUP-1-Decision-2B ★</td><td class="n">34.12%</td><td class="n">±0.85</td><td class="n">43.12 ms</td></tr>
+    <tr><td>LiquidAI d1-3B</td><td class="n">27.24%</td><td class="n">±0.80</td><td class="n">17.11 ms</td></tr>
+    <tr><td>Laya-Multilingual (~300M)</td><td class="n">11.76%</td><td class="n">±0.58</td><td class="n">10.48 ms</td></tr>
+  </table>
+  <p data-en="The accuracy and latency columns are the numbers from my benchmark post. The confidence interval column is my own addition, computed here.">Doğruluk ve gecikme sütunları benchmark gönderimdeki sayılar. Güven aralığı sütunu bu sayfada hesapladığım ek bilgi.</p>
+  <h2 data-en="Is the gap real?">Aradaki fark gerçek mi?</h2>
+  <p data-en="With 11,842 questions the standard error of an accuracy p is:">11.842 soruda bir doğruluk değeri p'nin standart hatası:</p>
+  <pre>SE = sqrt( p * (1 - p) / n )
+
+KUTUP-1:  sqrt(0.3412 * 0.6588 / 11842) = 0.0044   (95% CI: ±0.85 pp)
+d1-3B:    sqrt(0.2724 * 0.7276 / 11842) = 0.0041   (95% CI: ±0.80 pp)
+
+gap = 0.3412 - 0.2724 = 6.88 pp
+z   = gap / sqrt(SE1^2 + SE2^2) = 6.88 / 0.60 = 11.5</pre>
+  <blockquote data-en="A 6.88-point gap is more than 11 standard errors wide, so it is not sampling noise. The caveat: this treats questions as independent draws and compares models on the same question set, which only says the ranking is stable on this benchmark, not that the model is better at your task.">6,88 puanlık fark 11'den fazla standart hata genişliğinde; yani örnekleme gürültüsü değil. Uyarı: bu hesap soruları bağımsız örnekler sayıyor ve modelleri aynı soru kümesinde kıyaslıyor; yalnızca bu benchmark'ta sıralamanın kararlı olduğunu söyler, modelin senin görevinde daha iyi olduğunu değil.</blockquote>
+  <p data-en="Per subject, KUTUP-1 reached 59.52% in biology, 49.87% in psychology and 46.27% in economics, close to the 9B model that is 4.5× larger. It scores below CLEF-Flash overall, so I read this as a good size/speed trade-off, not as a win.">Konu bazında KUTUP-1 biyolojide %59,52, psikolojide %49,87 ve iktisatta %46,27 aldı; 4,5 kat büyük 9B modele yakın. Genelde CLEF-Flash'ın gerisinde, bu yüzden bunu bir kazanım değil, iyi bir boyut/hız dengesi olarak okuyorum.</p>
+
+  <h2>Laya-TR</h2>
+  <p data-en="Laya is a 322M-parameter, non-autoregressive decision model. It does not generate tokens; it scores all options at once:">Laya, 322M parametreli, otoregresif olmayan bir karar modeli. Token üretmez; tüm seçenekleri aynı anda puanlar:</p>
+  <table>
+    <tr><th data-en="Part">Bileşen</th><th data-en="Role">Görev</th></tr>
+    <tr><td data-en="Backbone (mmBERT-base)">Omurga (mmBERT-base)</td><td data-en="22-layer bidirectional encoder with the ModernBERT design (GeGLU, RoPE, sliding window); sees the context and all options together.">ModernBERT tasarımlı (GeGLU, RoPE, kayan pencere) 22 katmanlı çift yönlü kodlayıcı; bağlamı ve tüm seçenekleri birlikte görür.</td></tr>
+    <tr><td data-en="Decision head">Karar başlığı</td><td data-en="2-layer transformer that relates the options to each other.">Seçenekler arasındaki ilişkiyi kuran 2 katmanlı transformer.</td></tr>
+    <tr><td data-en="Scorer ([MASK] tokens)">Scorer ([MASK] token)</td><td data-en="Gathers the [MASK] vector in front of each option and scores them in parallel in one forward pass.">Her seçeneğin başındaki [MASK] vektörünü toplayıp tek geçişte paralel puanlar.</td></tr>
+    <tr><td>Act / Escalate</td><td data-en="Measures entropy and confidence: act when sure, escalate to a larger generative model when uncertain.">Entropi ve güveni ölçer: eminse eyleme geçer, belirsizse daha büyük bir üretici modele devreder.</td></tr>
+  </table>
+  <p data-en="I adapted it to Turkish with full fine-tuning instead of LoRA: about 15 thousand simple Turkish examples, one GPU, 10 minutes, with differential learning rates.">Onu LoRA yerine tam fine-tuning ile Türkçeye uyarladım: yaklaşık 15 bin basit Türkçe örnek, tek GPU, 10 dakika, farklı öğrenme oranlarıyla.</p>
+  <pre>backbone LR      = 2e-5     (keep the pretrained language knowledge)
+decision head LR = 1e-4     (adapt the decision mechanism)
+
+base:   1383 / 11842 = 11.68%    (random = 10%)
+Laya-TR: 2238 / 11842 = 18.90%
+gain:   +855 questions, 2238 / 1383 - 1 = +61.8% relative
+speed:  ~9.78 ms per question  ->  1 / 0.00978 ≈ 102 decisions per second</pre>
+  <blockquote data-en="The point is not the absolute score; it is that a small non-autoregressive model adapts to a new domain in minutes, where a generative LLM needs far more compute and time.">Önemli olan mutlak skor değil; küçük, otoregresif olmayan bir modelin yeni bir alana dakikalar içinde uyum sağlaması. Üretici bir LLM için bu çok daha fazla hesaplama ve süre ister.</blockquote>
+  <p data-en="Both models are small enough to fine-tune quickly on a specific domain such as finance, customer support or agent routing, and to run locally with low latency.">İki model de finans, müşteri desteği ya da agent yönlendirme gibi belirli bir alana hızlıca fine-tune edilebilecek ve yerelde düşük gecikmeyle çalışacak kadar küçük.</p>
+
+  <h2 data-en="Limits">Sınırlar</h2>
+  <p data-en="All numbers on this page come from MMLU-Pro-TR, a general-knowledge multiple-choice benchmark, plus my own timing runs. They say little about open-ended generation, and latency depends on hardware and batch size. Stage 3 (RLCD) is a plan, not a result.">Bu sayfadaki sayıların hepsi genel bilgi odaklı çoktan seçmeli MMLU-Pro-TR benchmark'ından ve kendi süre ölçümlerimden geliyor. Açık uçlu üretim hakkında çok az şey söylerler; gecikme de donanıma ve batch boyutuna bağlıdır. 3. aşama (RLCD) bir plan, sonuç değil.</p>
+</main>
+</div>
+<footer><div class="shell"><span>© 2026 Hüseyin Altıkulaç, MSc.</span><a class="back" href="../" data-en="turkishcodeman.github.io">turkishcodeman.github.io</a></div></footer>
+<script src="../i18n.js" defer></script>
+</body>
+</html>
