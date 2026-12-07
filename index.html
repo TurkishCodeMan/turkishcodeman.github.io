@@ -18,7 +18,7 @@
     <a class="brand" href="#top"><img src="profile.jpg" alt=""><span>Hüseyin Altıkulaç</span></a>
     <div class="right">
       <nav class="nav">
-        <a href="#about" data-en="About">Hakkımda</a><a href="#research" data-en="Research">Araştırma</a><a href="#models" data-en="Models">Modeller</a><a href="#labs" data-en="Architectures">Mimariler</a><a href="#experience" data-en="Experience">Deneyim</a><a href="#projects" data-en="Projects">Projeler</a><a href="#references" data-en="References">Kaynaklar</a><a href="#contact" data-en="Contact">İletişim</a>
+        <a href="#about" data-en="About">Hakkımda</a><a href="#research" data-en="Research">Araştırma</a><a href="#models" data-en="Models">Modeller</a><a href="#labs" data-en="Architectures">Mimariler</a><a href="#experience" data-en="Experience">Deneyim</a><a href="#projects" data-en="Projects">Projeler</a><a href="#blog" data-en="Blog">Blog</a><a href="#references" data-en="References">Kaynaklar</a><a href="#contact" data-en="Contact">İletişim</a>
       </nav>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" data-set="tr" aria-pressed="true">TR</button><button type="button" data-set="en" aria-pressed="false">EN</button>
@@ -144,8 +144,30 @@
       <p style="margin-top:20px"><a href="https://github.com/TurkishCodeMan?tab=repositories" target="_blank" rel="noopener" style="font:600 11px var(--mono)" data-en="All repositories →">Tüm repolar →</a></p>
     </section>
 
+    <section id="blog">
+      <div class="sh"><span class="kicker" data-en="07 / Blog">07 / Blog</span><h2 data-en="Course notes and writing.">Ders notları ve yazılar.</h2></div>
+      <p class="lede" data-en="One post per Stanford CS336 lecture, with formulas and worked numbers. Posts are written in Turkish.">Stanford CS336'nın her dersi için bir yazı: formüller ve sayısal örneklerle. Yazılar Türkçe.</p>
+      <div class="series">
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-1-sifirdan-dil-modeli-buyuk-resim/" target="_blank" rel="noopener"><span class="n">01</span><h3>API Varken Dil Modelini Neden Sıfırdan Kurarız? Büyük Resim, 6ND ve BPE</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-2-kaynak-hesabi-bellek-flop-roofline/" target="_blank" rel="noopener"><span class="n">02</span><h3>Eğitime Başlamadan Kâğıt Üzerinde Hesap: Bellek, FLOP ve Roofline</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-3-transformer-mimarisi-ve-hiperparametreler/" target="_blank" rel="noopener"><span class="n">03</span><h3>Modern Transformer Neden Böyle? Pre-Norm, RMSNorm, SwiGLU, RoPE ve Hiperparametreler</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-4-attention-alternatifleri-ve-mixture-of-experts/" target="_blank" rel="noopener"><span class="n">04</span><h3>Attention&#x27;a Alternatifler ve Mixture of Experts, Maliyeti Mimariyle Düşürmek</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-5-gpu-mimarisi-ve-hizli-ml-is-yukleri/" target="_blank" rel="noopener"><span class="n">05</span><h3>GPU Neden Bazen Çok Hızlı, Bazen Yavaş? Roofline, Tiling ve Wave Quantization</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-6-kernel-triton-ve-fusion-benchmark/" target="_blank" rel="noopener"><span class="n">06</span><h3>Önce Ölç, Sonra Kernel Yaz: Benchmark, Profiler, torch.compile ve Triton</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-12-degerlendirme-perplexity-benchmark-arena/" target="_blank" rel="noopener"><span class="n">12</span><h3>Bir Model &#x27;İyi&#x27; mi? Perplexity, Benchmark&#x27;lar, Arena ve Değerlendirmeye Güvenmenin Sınırları</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-13-egitim-verisi-nereden-gelir-common-crawl-telif/" target="_blank" rel="noopener"><span class="n">13</span><h3>Eğitim Verisi Nereden Geliyor? Common Crawl, Kitaplar, Kod ve Telif Meselesi</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-14-veri-isleme-filtreleme-minhash-lsh-karisim/" target="_blank" rel="noopener"><span class="n">14</span><h3>Ham Veriden Eğitim Verisine: Filtreleme, MinHash ve LSH ile Deduplication, Veri Karışımı</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-15-egitim-sonrasi-sft-rlhf-dpo/" target="_blank" rel="noopener"><span class="n">15</span><h3>Pretraining Bitti, Peki Modeli Nasıl Asistana Çeviriyoruz? SFT, RLHF ve DPO</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-16-dogrulanabilir-odullerle-rl-grpo/" target="_blank" rel="noopener"><span class="n">16</span><h3>Doğrulanabilir Ödüllerle RL, GRPO&#x27;nun Avantajı Nereden Geliyor ve Nerede Yanıltıyor?</h3><span class="t">↗</span></a>
+        <a class="srow" href="https://turkishcodeman.github.io/ai-blog/blog/cs336-ders-17-multimodal-modeller-clip-llava-qwen-vl/" target="_blank" rel="noopener"><span class="n">17</span><h3>Bir Resim Kaç Token Eder? CLIP&#x27;ten LLaVA&#x27;ya, Qwen-VL&#x27;den Chameleon&#x27;a Multimodal Modeller</h3><span class="t">↗</span></a>
+        </div>
+      <div class="links" style="margin-top:22px">
+        <a href="https://turkishcodeman.github.io/ai-blog/" target="_blank" rel="noopener" data-en="All posts →">Tüm yazılar →</a>
+      </div>
+    </section>
+
     <section id="references">
-      <div class="sh"><span class="kicker" data-en="07 / References">07 / Kaynaklar</span><h2 data-en="Every claim, one click away.">Her iddia, tek tık uzağında.</h2></div>
+      <div class="sh"><span class="kicker" data-en="08 / References">08 / Kaynaklar</span><h2 data-en="Every claim, one click away.">Her iddia, tek tık uzağında.</h2></div>
       <div class="refs">
         <a href="kutup-1/" target="_blank" rel="noopener"><b data-en="KUTUP-1 technical report">KUTUP-1 teknik raporu</b><span data-en="On this site">Bu sitede</span></a>
         <a href="https://huggingface.co/TurkishCodeMan/KUTUP-1-Decision-2B" target="_blank" rel="noopener"><b data-en="KUTUP-1-Decision-2B">KUTUP-1-Decision-2B</b><span data-en="Model card">Model kartı</span></a>
@@ -163,7 +185,7 @@
     </section>
 
     <section id="contact">
-      <div class="sh"><span class="kicker" data-en="08 / Elsewhere">08 / Başka yerlerde</span><h2 data-en="Follow the work where it lives.">Çalışmaları yayınlandığı yerden takip et.</h2></div>
+      <div class="sh"><span class="kicker" data-en="09 / Elsewhere">09 / Başka yerlerde</span><h2 data-en="Follow the work where it lives.">Çalışmaları yayınlandığı yerden takip et.</h2></div>
       <p class="lede" data-en="Models and datasets go to Hugging Face, code to GitHub, writing to the blog, and short updates to LinkedIn and X.">Modeller ve veri setleri Hugging Face'e, kod GitHub'a, yazılar blog'a; kısa güncellemeler LinkedIn ve X'e gider.</p>
       <div class="links">
         <a href="https://www.linkedin.com/in/huseyin-altikulac/" target="_blank" rel="noopener">LinkedIn ↗</a>
